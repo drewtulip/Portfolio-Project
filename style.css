@@ -803,3 +803,11 @@ a, button, summary, [role="button"], label, input, select, textarea, .hero-env {
   .sk-intro .sk-badge { font-size: 1.1rem; padding: .45rem 1.1rem; margin-top: .5rem; }
   .sk-intro .local-time { font-size: 1.4rem; }
 }
+
+/* Project tiles: role/tools line is for touch screens (desktop shows it in the hover card) */
+.sk-meta { display: none; }
+@media (hover: none), (max-width: 820px) {
+  .sk-title { font-size: 1.65rem; line-height: 1.25; }
+  .sk-grid .sk-sub { font-size: 1.15rem; line-height: 1.5; color: var(--cream); }
+  .sk-meta { display: block; font-family: var(--font-ui); font-size: 1.05rem; line-height: 1.55; color: var(--pink); }
+}
