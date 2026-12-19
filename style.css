@@ -795,3 +795,11 @@ a, button, summary, [role="button"], label, input, select, textarea, .hero-env {
 }
 .sk-intro .sk-badge:hover { transform: translateX(3px); }
 .sk-intro .sk-badge:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
+
+/* Phones: larger, easier-to-read hero text and pill */
+@media (max-width: 600px) {
+  .sk-intro .sk-quote { font-size: 1.5rem; line-height: 1.4; }
+  .sk-intro .handle { font-size: 1.15rem; line-height: 1.5; margin-bottom: .6rem; }
+  .sk-intro .sk-badge { font-size: 1.1rem; padding: .45rem 1.1rem; margin-top: .5rem; }
+  .sk-intro .local-time { font-size: 1.4rem; }
+}
