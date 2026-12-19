@@ -784,3 +784,14 @@ a, button, summary, [role="button"], label, input, select, textarea, .hero-env {
   .about-list li { flex-direction: column; gap: .3rem; }
   .about-list .row-role, .about-list .row-right { text-align: left; }
 }
+
+/* Small cream pill under the hero handles (links to the About page) */
+.sk-intro .sk-badge {
+  display: inline-block; margin-top: .35rem; padding: .3rem .9rem;
+  background: var(--cream); color: var(--red);
+  border-radius: 999px;
+  font-family: var(--font-ui); font-size: .95rem; line-height: 1.3;
+  text-decoration: none; transition: transform .2s ease;
+}
+.sk-intro .sk-badge:hover { transform: translateX(3px); }
+.sk-intro .sk-badge:focus-visible { outline: 2px solid var(--cream); outline-offset: 3px; }
